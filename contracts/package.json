@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@layerzerolabs/lz-evm-messagelib-v2": "^3.0.135",
+    "@layerzerolabs/lz-evm-protocol-v2": "^3.0.135",
+    "@layerzerolabs/oapp-evm": "^0.3.2",
+    "@selfxyz/contracts": "^1.2.1",
+    "solidity-bytes-utils": "^0.8.4"
+  }
+}
